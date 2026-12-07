@@ -67,3 +67,6 @@ brand_logo_url: https://www.getharvest.com/assets/svg/logo-harvest.svg
 images:
   - https://www.getharvest.com/assets/images/product/timetracking.png
 updated_at: 2026-04-07 10:43
+relations:
+  - type: competitor_of
+    item: toggl-track

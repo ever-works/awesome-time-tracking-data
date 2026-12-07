@@ -46,3 +46,6 @@ markdown: >-
 
   Free and open-source. Self-hosting required.
 updated_at: 2026-03-20 03:48
+relations:
+  - type: open_source_alternative_to
+    item: toggl-track

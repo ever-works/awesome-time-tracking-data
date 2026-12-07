@@ -137,3 +137,8 @@ markdown: >-
   value data ownership.
 brand: solidtime
 updated_at: 2026-03-16 23:57
+relations:
+  - type: open_source_alternative_to
+    item: toggl-track
+  - type: open_source_alternative_to
+    item: clockify

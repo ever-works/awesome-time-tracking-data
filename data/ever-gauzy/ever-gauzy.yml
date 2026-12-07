@@ -40,3 +40,10 @@ markdown: >-
   can access, modify, and distribute it under an open-source license.
 brand: Ever Co. LTD
 updated_at: 2026-04-04 22:53
+relations:
+  - type: open_source_alternative_to
+    item: hubstaff
+  - type: open_source_alternative_to
+    item: toggl-track
+  - type: open_source_alternative_to
+    item: harvest
