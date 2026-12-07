@@ -6,6 +6,7 @@ category: Time Tracking Utilities & Calculators
 tags:
   - billable-hours
   - calculator
+featured: false
 markdown: |-
   ## Overview
 
@@ -18,3 +19,4 @@ markdown: |-
   - Review the differences by source line or download a CSV without the group keys.
 
   The worked example shows why three ten-minute entries can appear as either 90 or 30 minutes when rounding up to half hours. The input stays in the browser. The tool does not track time, determine a billing policy, or create invoices.
+updated_at: 2026-12-07 17:00
