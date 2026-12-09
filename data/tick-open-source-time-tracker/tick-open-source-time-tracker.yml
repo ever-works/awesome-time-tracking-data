@@ -16,9 +16,9 @@ featured: false
 markdown: |-
   ## Overview
 
-  I built Tick because the trackers I tried either wanted an account before I could even start a timer, or kept the features I cared about behind a paid plan. Some didn't have them at all. So I made my own and put in only what I actually use: a month calendar view, reports for any date range, and export to CSV and PNG. It runs in the browser, there's no sign-up, and the code is open source (MIT).
+  Tick is a small open-source (MIT) time tracker that runs in the browser with no sign-up. Its author built it after other trackers asked for an account before the first timer or kept features behind a paid plan, so it keeps to the basics: a timer, a month calendar view, reports for any date range, and export to CSV and PNG.
 
-  On the hosted version your entries live in the browser's localStorage and never leave your machine. The flip side: clear your site data and they're gone, so there's a JSON backup in Settings. If you run it locally, it writes to a SQLite file instead.
+  In the hosted version, entries stay in the browser's localStorage and never leave the machine, so clearing site data deletes them; Settings has a JSON backup for that. Run locally, Tick writes to a SQLite file instead.
 
   ## Features
 
@@ -37,6 +37,11 @@ markdown: |-
 
   - Freelancers who just need to know how many hours to bill this month
   - Developers curious where their working time actually goes
+
+  ## Links
+
+  - Live demo: <https://yuragets.github.io/tick/>
+  - Source code: <https://github.com/yuragets/tick>
 brand: Tick
 images:
   - https://raw.githubusercontent.com/yuragets/tick/main/media/poster.png
