@@ -406,3 +406,10 @@ markdown: >-
 
   **No subscription fees, no per-user costs, no feature restrictions**
 updated_at: 2026-03-21 03:18
+relations:
+  - type: open_source_alternative_to
+    item: toggl-track
+  - type: open_source_alternative_to
+    item: harvest
+  - type: open_source_alternative_to
+    item: clockify

@@ -86,3 +86,6 @@ images:
   - https://clockify.me/assets/images/tracker-timer.png
   - https://clockify.me/assets/images/timesheets.png
 updated_at: 2026-04-20 20:01
+relations:
+  - type: alternative_to
+    item: toggl-track

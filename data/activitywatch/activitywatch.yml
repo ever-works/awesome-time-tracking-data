@@ -184,3 +184,8 @@ markdown: >-
   Since all data is local, ActivityWatch is inherently self-hosted. Advanced
   users can sync data between devices using their own infrastructure if desired.
 updated_at: 2026-04-07 10:43
+relations:
+  - type: open_source_alternative_to
+    item: rescuetime
+  - type: open_source_alternative_to
+    item: wakatime

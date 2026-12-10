@@ -76,3 +76,6 @@ markdown: >
   - **Hosted Service:** €3 per month per account (via
   [timetagger.app](https://timetagger.app))
 updated_at: 2025-05-13 22:52
+relations:
+  - type: open_source_alternative_to
+    item: toggl-track

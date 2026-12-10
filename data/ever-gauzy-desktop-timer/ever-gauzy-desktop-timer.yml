@@ -74,3 +74,6 @@ markdown: >-
   For more information and downloads, visit
   [https://gauzy.co/downloads](https://gauzy.co/downloads).
 updated_at: 2025-05-13 22:52
+relations:
+  - type: built_on
+    item: ever-gauzy
