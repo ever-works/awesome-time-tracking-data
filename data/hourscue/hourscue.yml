@@ -2,10 +2,10 @@ name: "HoursCue"
 description: "Chrome extension for freelancers that shows a cue to start or switch a timer after focused time on a mapped client work site. It has a built-in local timer, and Pro can start timers in Toggl Track, Harvest or Clockify."
 source_url: https://hourscue.com/
 category:
-  - "Browser Extensions"
-  - "Freelancers"
+  - "Time Tracking Software"
+  - "Time Tracking Integration"
 tags:
-  - chrome-extension
+  - browser-extension
   - freelancers
   - reminders
   - time-tracking
