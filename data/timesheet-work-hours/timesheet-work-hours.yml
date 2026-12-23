@@ -1,0 +1,12 @@
+name: "Timesheet: Work Hours"
+description: "Android app for keeping your own log of hours worked: one-tap clock in and out, unpaid breaks, night shifts, several jobs with their own hourly rate, and your own daily and weekly overtime rules. Works offline with no account."
+source_url: "https://play.google.com/store/apps/details?id=com.play3rs.timesheet"
+category: "Mobile Time Tracking"
+tags:
+  - "Mobile"
+  - "Android"
+  - "Offline"
+  - "Overtime"
+featured: false
+markdown: "## Overview\n\nTimesheet: Work Hours is an Android app for keeping a personal record of the hours you work. Clock in on arrival, clock out when you leave, and the week builds itself: hours per day, hours above your limit, and an estimate of their value at the hourly rate you entered.\n\n## Features\n\n- **One-tap clocking**: one tap for the start of a shift, one for the end\n- **Several jobs**: each with its own hourly rate and color\n- **Unpaid breaks**: deducted from the shift\n- **Night shifts**: shifts that cross midnight, with hours counted on the day they were worked\n- **Edit a shift**: fix the time, the break or the job after the fact\n- **Your own overtime rules**: a daily limit, a weekly limit and the premium applied above them\n- **Weekly summary**: total hours, hours above the limit, estimated earnings\n- **Export**: copy the week as CSV to the clipboard, or a formatted PDF timesheet (Pro)\n- **Offline**: no account, shifts stay on the phone\n\n## Good to know\n\nTotals are estimates computed from the hours, rates, breaks and rules you enter. It is a personal logging tool, not payroll software or legal advice. The app shows ads and offers a Pro subscription.\n\n## Pricing\n\nFree with ads. Pro is a weekly subscription with a 7-day free trial, or a one-time lifetime purchase.\n"
+updated_at: "2026-12-23 08:51"
