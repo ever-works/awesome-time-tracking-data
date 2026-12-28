@@ -1,0 +1,14 @@
+name: HourBrief – Biweekly Timesheet Calculator
+description: Total two weeks of work hours, deduct unpaid breaks and review
+  overtime by week. Print a basic timesheet or export a CSV for free.
+source_url: https://timesheetcalculatorapp.com/biweekly-timesheet-calculator
+category:
+  - Time Tracking Utilities & Calculators
+tags:
+  - timesheets
+collections: []
+featured: false
+updated_at: 2026-12-28 17:05
+status: pending
+submitted_by: 36f1a04e-4295-4051-a096-d771c1a85ef0
+submitted_at: 2026-12-28 17:05
