@@ -1,0 +1,12 @@
+name: "PurposeGate"
+description: "iPhone app that puts a short pause and a question in front of the apps you choose, during the hours you choose, with timed unlocks, daily limits and a focus timer."
+source_url: "https://purposegate.com/"
+category: "Digital Wellness"
+tags:
+  - "screen-time"
+  - "app-blocker"
+  - "ios"
+  - "mindful-usage"
+  - "freemium"
+markdown: "## Overview\n\nPurposeGate is an iPhone app (iOS 17 or later) that puts a short pause in front of the apps you choose, during the hours you choose. Gates start and end on schedule, even when the app is closed.\n\n## Features\n\n- Gates for chosen apps: pick them with Apple's Screen Time picker and set the hours\n- A pause and a question (\"what did you mean to do?\") when a gated app is opened\n- Short unlocks of a few minutes; each unlock makes the next pause a little longer\n- Three levels: Gentle, Standard and Strict (Strict is part of Pro)\n- Focus timer with scenes and sounds, and focus blocks set from a sentence such as \"cooking dinner for 40 minutes\"\n- Daily limits and a Home Screen widget\n\n## Pricing\n\nFree to download; the free plan blocks apps and runs gates. Pro is $17.99 a month or $89.99 a year, with a 7-day free trial for new subscribers.\n\n## Links\n\n- Website: <https://purposegate.com/>\n- App Store: <https://apps.apple.com/us/app/purposegate-focus-gates/id6835617173>\n"
+updated_at: "2026-12-28 18:00"
