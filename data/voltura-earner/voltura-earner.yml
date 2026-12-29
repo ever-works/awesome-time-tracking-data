@@ -1,0 +1,13 @@
+name: "Voltura Earner"
+description: "Windows time tracker that keeps work logs on the PC, calculates overtime and estimated earnings, and exports timesheets to Excel."
+source_url: "https://earner.voltura.se/"
+category: "Time Tracking Software"
+tags:
+  - "windows"
+  - "offline"
+  - "overtime"
+  - "reporting"
+  - "free"
+  - "open-source"
+markdown: "## Features\n\n- Track time by task and pause the timer for breaks.\n- Set a daily limit and choose whether to stop at the limit or keep tracking at a regular or overtime rate.\n- Estimate earnings after daily costs and hide live amounts when sharing your screen.\n- Export daily totals, sessions and time by task to an Excel workbook.\n\n## Pricing\n\nFree and open source under the MIT license. No account required.\n\n## Download\n\n[Voltura Earner for Windows](https://earner.voltura.se/)\n"
+updated_at: "2026-12-29 17:52"
