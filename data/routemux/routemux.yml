@@ -1,0 +1,13 @@
+name: RouteMux
+description: One AI gateway for coding agents & apps. Connect Claude Code, Codex
+  CLI, Cursor via one API key. 150+ models with failover.
+source_url: https://routemux.com
+category:
+  - productivity-tool
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-29 18:29
+status: pending
+submitted_by: 761d82d4-335f-47df-bea8-d75d30d5b6ee
+submitted_at: 2026-12-29 18:29
