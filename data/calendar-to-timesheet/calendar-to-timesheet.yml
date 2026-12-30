@@ -1,0 +1,14 @@
+name: "Calendar to Timesheet"
+description: "Browser tool that turns a calendar file (.ics or the ZIP from Google Calendar) into hours per client and project, as an Excel spreadsheet, PDF timesheet or CSV file. The calendar file stays on your device."
+source_url: "https://zeitaufstellung.pitufo-holdings.de/en/calendar-hours-to-excel/"
+category: "Time Tracking Software"
+tags:
+  - "calendar"
+  - "timesheet"
+  - "freelancers"
+  - "privacy"
+  - "browser"
+  - "export"
+featured: false
+markdown: "## Overview\n\nCalendar to Timesheet reads a calendar file and adds up the hours per client and project. It takes both from event titles such as \"Miller / Website: draft\", or uses the calendar name as the client. It is not a timer: it only counts what is in the calendar.\n\n## Features\n\n- Input: .ics files or the ZIP from Google Calendar, several at once\n- Output: Excel, PDF timesheet or CSV\n- Hourly rates in EUR, CHF, USD or GBP\n- Rounding to 6, 10, 15 or 30 minutes\n- Own rules for assigning events, break deduction and a choice of how overlapping events count\n- Runs in the browser, the calendar file is not uploaded\n\n## Pricing\n\nFree for periods of up to 31 days at a time, without sign-up. Longer periods in one file need a one-time purchase of 10.92 EUR plus tax.\n\n## Links\n\n- Website: <https://zeitaufstellung.pitufo-holdings.de/en/calendar-hours-to-excel/>\n"
+updated_at: "2026-12-30 08:13"
